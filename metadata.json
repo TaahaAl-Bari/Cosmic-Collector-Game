@@ -1,0 +1,5 @@
+{
+  "name": "Cosmic Collector",
+  "description": "A browser-based space game where you pilot a spaceship to collect star fragments while dodging dangerous asteroids. Features multiple levels and a high score system.",
+  "requestFramePermissions": []
+}
